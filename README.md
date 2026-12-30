@@ -29,7 +29,7 @@ npx expo install react-dom react-native-web
 npx expo start --web
 ```
 
-接続先を変える（学校サーバーのIPアドレスを指定）:
+接続先を変える（サーバーのIPアドレスを指定）:
 
 ```bash
 const API = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:3001';
